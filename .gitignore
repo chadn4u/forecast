@@ -1,0 +1,19 @@
+# Environment
+.env
+venv/
+
+# Data pipeline (jangan commit data production)
+data/
+data_clean/
+data_parquet/
+logs/
+results/
+backtest_report.csv
+fore_cast_prod.zip
+executive_summary_report.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store

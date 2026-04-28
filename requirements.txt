@@ -1,0 +1,8 @@
+pandas>=2.0
+sqlalchemy>=2.0
+psycopg2-binary
+pyarrow
+prophet
+holidays
+python-dotenv
+plotly
